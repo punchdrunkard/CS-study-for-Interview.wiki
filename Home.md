@@ -1,1 +1,1 @@
-Welcome to the CS-study-for-Interview wiki!
+배운 전공 지식 내용을 깊이 있게 복습하고 면접에 대비하기 위한 CS 스터디 레포입니다!
