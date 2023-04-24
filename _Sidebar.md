@@ -1,5 +1,5 @@
 # 스터디 진행
-- [스터디 진행 방식](https://github.com/dar-jeeling/CS-study-for-Interview/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%EC%A7%84%ED%96%89-%EB%B0%A9%ED%96%A5)
+- [스터디 진행 방식](https://github.com/dar-jeeling/CS-study-for-Interview/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%EC%A7%84%ED%96%89-%EB%B0%A9%EC%8B%9D)
 - [스터디 진행 표](https://github.com/dar-jeeling/CS-study-for-Interview/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%EC%A7%84%ED%96%89%ED%91%9C)
 
 # 레포 관련
